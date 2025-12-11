@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bar Jazz Milano</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <h1>Benvenuto al Bar Jazz Milano</h1>
+        <p>Un'esperienza unica di musica jazz e atmosfera elegante nel cuore di Brera</p>
+    </header>
+    
+    <!-- Sezione di Prenotazione -->
+    <section id="prenotazione">
+        <h2>Prenota il tuo posto</h2>
+        <form action="thank-you.html">
+            <label for="data">Data:</label>
+            <input type="date" id="data" name="data" required>
+            
+            <label for="ora">Ora:</label>
+            <input type="time" id="ora" name="ora" required>
+            
+            <label for="persone">Numero di persone:</label>
+            <input type="number" id="persone" name="persone" min="1" max="10" required>
+            
+            <label for="nome">Nome:</label>
+            <input type="text" id="nome" name="nome" required>
+            
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+            
+            <button type="submit">Prenota</button>
+        </form>
+    </section>
+    
+    <!-- Footer -->
+    <footer>
+        <p>Contattaci: barjazzmilano@example.com | Orari: 18:00 - 02:00</p>
+    </footer>
+</body>
+</html>
